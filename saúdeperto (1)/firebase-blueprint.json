@@ -1,0 +1,71 @@
+{
+  "entities": {
+    "User": {
+      "collection": "users",
+      "document": {
+        "userId": "string",
+        "name": "string",
+        "email": "string",
+        "role": "string",
+        "phone": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "Establishment": {
+      "collection": "establishments",
+      "document": {
+        "id": "string",
+        "name": "string",
+        "type": "string",
+        "address": "string",
+        "latitude": "number",
+        "longitude": "number",
+        "phone": "string",
+        "rating": "number",
+        "openHours": "string",
+        "specialties": "array"
+      }
+    },
+    "Appointment": {
+      "collection": "appointments",
+      "document": {
+        "id": "string",
+        "patientUid": "string",
+        "patientName": "string",
+        "establishmentId": "string",
+        "establishmentName": "string",
+        "specialty": "string",
+        "date": "string",
+        "time": "string",
+        "status": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "Medicament": {
+      "collection": "medicaments",
+      "document": {
+        "id": "string",
+        "establishmentId": "string",
+        "establishmentName": "string",
+        "name": "string",
+        "dosage": "string",
+        "price": "number",
+        "inStock": "boolean",
+        "category": "string"
+      }
+    },
+    "Order": {
+      "collection": "orders",
+      "document": {
+        "id": "string",
+        "patientUid": "string",
+        "patientName": "string",
+        "establishmentId": "string",
+        "items": "array",
+        "totalPrice": "number",
+        "status": "string",
+        "createdAt": "timestamp"
+      }
+    }
+  }
+}

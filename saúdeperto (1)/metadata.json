@@ -1,0 +1,6 @@
+{
+  "name": "SaúdePerto",
+  "description": "Aplicativo de saúde para localização de unidades, agendamento de consultas e farmácias",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

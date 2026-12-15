@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "383947402690",
+    "project_id": "gen-lang-client-0994184557",
+    "storage_bucket": "gen-lang-client-0994184557.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383947402690:android:d7c1e14005e0461c447a5b",
+        "android_client_info": {
+          "package_name": "com.aistudio.saudeperto.xyzab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "383947402690-f3686in38k0vk516e8rdhd8jpu1gu9n6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.saudeperto.xyzab",
+            "certificate_hash": "7474ce99d94e43466a09ee6db89b6d04fe97522e"
+          }
+        },
+        {
+          "client_id": "383947402690-mbs4t9i1a3c3dno2n8kikgt43qu3k8mt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.saudeperto.xyzab",
+            "certificate_hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+          }
+        },
+        {
+          "client_id": "383947402690-rppp7jpmfj4puhkh9f4t143nipee8sd2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAW-pFWHkauIBWrjFQ9FkRfmWqvWXKXO0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "383947402690-rppp7jpmfj4puhkh9f4t143nipee8sd2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
