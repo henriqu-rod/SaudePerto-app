@@ -1,7 +1,7 @@
 # app-saude
 Aplicativo para facilitar o acesso a serviços de saúde e pesquisa de informações.
 
-SaúdePerto
+SaúdePerto: 
 
 ## Sobre o projeto
 Nosso aplicativo foi desenvolvido com o objetivo de facilitar o acesso a serviços de saúde e informações sobre medicamentos. A plataforma permite localizar unidades de saúde, pesquisar medicamentos e consultar informações, oferecendo mais praticidade aos usuários.
@@ -20,9 +20,12 @@ Nosso aplicativo foi desenvolvido com o objetivo de facilitar o acesso a serviç
 - Integrante 3: Diego Arruda Costa
 - Integrante 4: Francisco Ruann Azevedo do Nascimento
 - Integrante 5: Matheus Hiago de Araujo Carvalho
+- Integrante 6: Isaac Leonam Costa Oliveira
+- Integrante 7: Darlan Henrique dos Santos Sousa
+- Integrante 8: Pedro Henrique Rodrigues de Brito
 
 ## Vídeos do projeto
 
-[Colocar o link do vídeo]
+Vídeo do aplicativo SaúdePerto: https://youtu.be/QfXDNcfWyik
 
-[Colocar o link do vídeo]
+Vídeo do pitch: https://youtu.be/38IijDvzNo4
